@@ -90,7 +90,7 @@ http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/133492.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/W4Lh50kc/SONY-AATH-HD.png" group-title="Bangla",‎ ‎SONY ATTH
 http://27.124.71.27/Sony_Aath/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/2PQfcOh.png" group-title="Bangla",Jalsha Movies HD
-http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/132121.ts
+http://live.balajibroadband.com:3500/live/457.m3u8
 2..https://app.uckingcrazy1.workers.dev/api/play/Jalsha%20Movies.m3u8 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/4_244.png" group-title="Hindi",46.Sony Entertainment HD
@@ -161,9 +161,9 @@ https://app.uckingcrazy1.workers.dev/api/play/Star%20Sports%201.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.tataplay.com/s3-api/v1/assets/channels/star-sports-2-hd.webp" group-title="Sports",88.Star Sports 2 HD
 https://app.uckingcrazy1.workers.dev/api/play/Star%20Sports%202.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.tataplay.com/s3-api/v1/assets/channels/star-sports-select-1-hd.webp" group-title="Sports",89.Star Sports Select 1 HD
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8
+http://live.balajibroadband.com:3500/live/460.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.tataplay.com/s3-api/v1/assets/channels/star-sports-select-2-hd.webp" group-title="Sports",90.Star Sports Select 2 HD
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/8.m3u8
+http://live.balajibroadband.com:3500/live/461.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://shorturl.at/biOoj" group-title="Sports",91.PTV Sports HD
 http://filex.me:8080/live/03098001921RDB/03098001921RDB/247170.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.epg.best/us/WillowCricket.us.png" group-title="Sports",92. Willow Cricket HD
@@ -197,7 +197,7 @@ https://app.uckingcrazy1.workers.dev/api/stream/eyJ1cmwiOiJodHRwczovL2xpdmV0di5z
 #EXTINF:-1 tvg-id="" tvg-logo="https://iili.io/F8gQjJS.png" group-title="Cartoon",105.ZB Cartun TV
 https://server.zillarbarta.com/zbcatun/video.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/DKVLQ7m.png" group-title="Music",106.MTV HD
-http://starhub.pro:80/live/atuljisgpr/sonuiptv/4029.ts
+http://live.balajibroadband.com:3500/live/248.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/TNk56Ai.png" group-title="Music",108.Sangeet Bangla
 http://103.175.73.12:8080/live/379/379_0.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/jhmovie/images/7/7b/Goldmines_logo.png" group-title="Movies",105.Goldmines
