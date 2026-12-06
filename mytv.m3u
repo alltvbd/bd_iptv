@@ -132,7 +132,7 @@ https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg014
                    
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/8GG7Ny9.png" group-title="Documentary",68.Discovery HD 
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/63.m3u8
+http://live.balajibroadband.com:3500/live/3428.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://go4.pw/India/Historytv18.png" group-title="Documentary",64.HISTORY TV 18 HD
 https://n18syndication.akamaized.net/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/m7Cl2M9.png" group-title="Documentary",65.National Geographic HD Hindi
@@ -190,8 +190,8 @@ http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/64.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.tataplay.com/s3-api/v1/assets/channels/super-hungama.webp" group-title="Cartoon",104.Super Hungama
 http://starhub.pro:80/live/atuljisgpr/sonuiptv/66162.ts
-#EXTINF:-1 tvg-id="" tvg-logo="https://www.tataplay.com/s3-api/v1/assets/channels/hungama-tv.webp" group-title="Cartoon",104.Hungama
-http://vca.easy747.com:80/live/0578694/1295K6K/510267.ts
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.tataplay.com/s3-api/v1/assets/channels/hungama-tv.webp" group-title="Cartoon",104.Hungam
+http://live.balajibroadband.com:3500/live/1391.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/FFwSjdzS/Pogo.jpg" group-title="Cartoon",104.Pogo
 https://app.uckingcrazy1.workers.dev/api/stream/eyJ1cmwiOiJodHRwczovL2xpdmV0di5zaGFtb24tY2FibGUubmV0L3Byb3h5L3Byb3h5LnBocD9pZD01ZWU0NDI5Yzg3NTliZGNkMWM3MjlhZmJiOGU1OWE1ZDVjMDQmZXh0PS5tM3U4IiwicmVmZXJlciI6Imh0dHBzOi8vbGl2ZXR2LnNoYW1vbi1jYWJsZS5uZXQvIiwib3JpZ2luIjoiaHR0cHM6Ly9saXZldHYuc2hhbW9uLWNhYmxlLm5ldCIsImNoYW5uZWwiOiJQT0dPIiwiaGVhZGVycyI6eyJVc2VyLUFnZW50IjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEyNS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiUmVmZXJlciI6Imh0dHBzOi8vbGl2ZXR2LnNoYW1vbi1jYWJsZS5uZXQvIiwiT3JpZ2luIjoiaHR0cHM6Ly9saXZldHYuc2hhbW9uLWNhYmxlLm5ldCJ9fQ.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://iili.io/F8gQjJS.png" group-title="Cartoon",105.ZB Cartun TV
