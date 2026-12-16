@@ -111,17 +111,12 @@ https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t_720/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k_720/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/59975785291.png " group-title="Hindi",54.Star Gold HD
 http://103.114.11.37:8081/StarGold/index.m3u8?token=sbox
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/UNNcOef.png" group-title="Hindi",55.Shemaroo TV
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/RjiBQP2.png" group-title="Hindi",56.Zee Action
 https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w_720/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/tv/150/150/bnw/zee-cinema-white.png " group-title="Hindi",58.Zee Cinema HD
 https://j6nfugukcl.gpcdn.net/tile_5/1080p.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://go4.pw/India/SONY_wah.png" group-title="Hindi",SONY WAH
 http://live.balajibroadband.com:3500/live/1393.m3u8
-
-                  
-
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/D0KSP0qB/Zee-24-Ghanta-2025-Logo-2025.webp" group-title=" India News TV ".Zee 24 Ghanta
 https://d2dsoyvkr33m05.cloudfront.net/index_5.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="	https://lo1.in/ind/ZEE NEWS UP.png" group-title=" India News TV ",.Zee News
