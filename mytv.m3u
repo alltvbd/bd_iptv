@@ -152,7 +152,7 @@ http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-11784-j9kylfd4-v2/imageContent-11784-j9kylfd4-m3.png" group-title="Sports",85.Sony Ten 2 HD
 http://live.balajibroadband.com:3500/live/891.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="http://openboxv8s.com/india/star_sports_in_1_hindi.png " group-title="Sports",88.Star Sports 1 HD
-https://app.uckingcrazy1.workers.dev/api/play/Star%20Sports%201.m3u8
+http://s1.sm-monirul.top/%40sm_iptv_bd/stream.php?id=STAR.SPORTS.1.HD&sm=.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.tataplay.com/s3-api/v1/assets/channels/star-sports-2-hd.webp" group-title="Sports",88.Star Sports 2 HD
 http://live.balajibroadband.com:3500/live/1109.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.tataplay.com/s3-api/v1/assets/channels/star-sports-select-1-hd.webp" group-title="Sports",89.Star Sports Select 1 HD
